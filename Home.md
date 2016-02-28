@@ -1,7 +1,7 @@
 # Super Simple Stocks
 
 ##Index
-* [Problem Statement](problem.md)
+* [Problem Statement](problem)
 * [Assumptions](#assumptions)
 * [Glossary](glossary.md)
 
