@@ -3,7 +3,7 @@
 ##Index
 * [Problem Statement](problem)
 * [Assumptions](#assumptions)
-* [Glossary](glossary.md)
+* [Glossary](glossary)
 
 ## Assumptions
 
