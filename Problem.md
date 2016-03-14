@@ -41,5 +41,5 @@ Provide working source code that will:
 | Dividend Yield | Last Dividend / Stock Price | ( Fixed Dividend * Par Value ) / Stock Price |
 | P/E Ratio | Stock Price / Last Dividend | N/A |
 | Geometric Mean | ![Geometric Mean](assets/Geometric Mean.png) |  |
-| Stock Price | ![Stock Price Formula](assets/Stock Price Formula.png) |  |
+| Stock Price | ![Stock Price Formula](assets/Stock Price Formula.png) | ![Stock Price Formula](assets/Stock Price Formula.png) |
 *tp and tq are the price and quantity respectively of a trade i*

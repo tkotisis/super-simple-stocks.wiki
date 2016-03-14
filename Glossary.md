@@ -1,6 +1,8 @@
 # Glossary
 
 ## Index
+* [Ask](#ask)
+* [Bid](#bid)
 * [Common Stock](#common-stock)
 * [Dividend](#dividend)
 * [Dividend Yield](#dividend-yield)
@@ -10,6 +12,14 @@
 * [P/E (Price-Earnings) Ratio](#pe-price-earnings-ratio)
 * [Preferred Stock](#preferred-stock)
 * [Stock](#stock)
+
+#### Ask
+**Ask** is the price a seller is willing to accept for a stock.  
+Along with the price, the ask quote will generally also stipulate the amount of the stock willing to be sold at that price.
+
+#### Bid
+**Bid** is an offer to buy a stock.  
+It will stipulate both the price and the quantity to be purchased.
 
 #### Common Stock
 A **common stock** is a type of [stock](#stock) that entitles the owner to vote at shareholders' meetings and to receive [dividends](#dividend).

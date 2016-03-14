@@ -1,11 +1,16 @@
 # Super Simple Stocks
 
-##Index
+## Index
 * [Problem Statement](problem)
 * [Assumptions](#assumptions)
+* [Use Cases](use cases)
+* [Supplementary Specification](supplementary specification)
 * [Glossary](glossary)
 
 ## Assumptions
+
+#### Prices
+All prices are represented in pennies for simplicity.
 
 #### P/E Ratio Calculation
 While calculating each stock's P/E ratio, we assume a [payout ratio][dividend-payout-ratio] of 1.  
